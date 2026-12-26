@@ -5,21 +5,21 @@
 class Xscan < Formula
   desc "Security scanner for Kubernetes and Crossplane resources"
   homepage "https://xscan.openchack.com/"
-  version "0.1.0-alpha.4"
+  version "0.1.0-alpha.5"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.4/xscan_0.1.0-alpha.4_darwin_amd64.tar.gz"
-      sha256 "e393b8a1d8fb6192e2f3dc5917a19b2baf03812632706c45f55e10ed27d7a2c2"
+      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.5/xscan_0.1.0-alpha.5_darwin_amd64.tar.gz"
+      sha256 "87fc0d1c88528df771d3ff29dc50a988abc2d5d6d4b8575a1ae7c4151a6ed9d7"
 
       define_method(:install) do
         bin.install "xscan"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.4/xscan_0.1.0-alpha.4_darwin_arm64.tar.gz"
-      sha256 "962cebfa25a91d69ccf82195f5ade6f9fe1acb7e70671299c9ef3d5bb6bc8da0"
+      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.5/xscan_0.1.0-alpha.5_darwin_arm64.tar.gz"
+      sha256 "fee697c32fe1ed1fc9c6aa5e20deaae2695e82166c1bcd6df7d6b72774700bbd"
 
       define_method(:install) do
         bin.install "xscan"
@@ -29,15 +29,15 @@ class Xscan < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.4/xscan_0.1.0-alpha.4_linux_amd64.tar.gz"
-      sha256 "f50dd8009ee5a9867e741ea4d600d9c01fc3b4807f65bee1332180618ca46528"
+      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.5/xscan_0.1.0-alpha.5_linux_amd64.tar.gz"
+      sha256 "f9838443863df6f6e47043ba5fbe132dbce08a996a53a3c0bbd4686f376dfa38"
       define_method(:install) do
         bin.install "xscan"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.4/xscan_0.1.0-alpha.4_linux_arm64.tar.gz"
-      sha256 "621c31194f9fa1369635ee9b09834e338bede72409f54814cd44a1baedac40cd"
+      url "https://github.com/openchack/xscan/releases/download/v0.1.0-alpha.5/xscan_0.1.0-alpha.5_linux_arm64.tar.gz"
+      sha256 "f7b5428cb25c312c0cde3f76689af32afa23cee1dcd65225e7d1c8a64f6c3d57"
       define_method(:install) do
         bin.install "xscan"
       end
