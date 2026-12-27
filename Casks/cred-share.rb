@@ -4,21 +4,25 @@ cask "cred-share" do
 
   on_macos do
     on_arm do
-      sha256 ""
+      sha256 "930e6224bf01a64e7385c8f104e36c7e8bb3b4bd43ddad2cfe49a3819082cdbd"
       url "https://github.com/openchack/cred-share/releases/download/v#{version}/cred-share_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 ""
+      sha256 "c0dcc6018170ddb862465ada67afef61f5ba9889c60b872f166e112e3871e605"
       url "https://github.com/openchack/cred-share/releases/download/v#{version}/cred-share_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 ""
+      sha256 "4d3c2d058f6d4d82f2d31c06718c6f6e434fa4cb196b2c65a92ff22ea9a2071b
+a47dbbb0dd4f3d4cd56fa9907ef69676f9a4f0daa4e10c354223b6b8aa53ca7c
+169eeedf56127647a23d39a5e930cd925cf8d8bdcf71c552117d0ccdc63aa3d3"
       url "https://github.com/openchack/cred-share/releases/download/v#{version}/cred-share_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 ""
+      sha256 "d9854d154541b60ea27af3363f94e271eddfb60ac14b41e145ff29f838c4888b
+32fbe66354010b2e7aacd56346a84c13d3833f305873428d3769a1ec51144b17
+12d9e0f48f2c0a95a1b91f9fa923df7e3cc399f933ccb025f0c469663f9b3658"
       url "https://github.com/openchack/cred-share/releases/download/v#{version}/cred-share_#{version}_linux_amd64.tar.gz"
     end
   end
